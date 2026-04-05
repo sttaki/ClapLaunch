@@ -1,0 +1,13 @@
+# Core (all platforms)
+sounddevice>=0.4.6
+numpy>=1.24.0
+
+# macOS system tray
+rumps>=0.4.0; sys_platform == "darwin"
+pyobjc-framework-Cocoa>=9.0; sys_platform == "darwin"
+py2app>=0.28; sys_platform == "darwin"
+
+# Windows / Linux system tray
+pystray>=0.19; sys_platform != "darwin"
+Pillow>=10.0; sys_platform != "darwin"
+plyer>=2.1.0; sys_platform != "darwin"
